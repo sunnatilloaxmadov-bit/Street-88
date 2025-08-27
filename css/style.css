@@ -1,0 +1,164 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+.container{
+    max-width: 1140px;
+    width: 100%;
+    margin: auto;
+}
+.navbar_top{
+    width: 100%;
+    height: 65px;
+    background-color: black;
+    color: white;
+}
+.navbar_top_boxs{
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar_map{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+.navbar_map_text{
+    font-size: 16px;
+    font-weight: 400;
+}
+.navbar_top_lists{
+    display: flex;
+    gap: 20px;
+}
+.navbar_top_link{
+    color: white;
+    font-size: 16px;
+    font-weight: 400;
+    transition: 0.5s;
+}
+.navbar_top_link:hover{
+    color: #69CF17BF;
+}
+
+
+/* navbar menu */
+
+.navbar_menu{
+    width: 100%;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    background-color: black;
+}
+.navbar_menu_cards{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.logo{
+    font-size: 36px;
+    font-weight: 700;
+    padding: 12px 18px !important;
+    background-color: #0A9418;
+    border: 4px solid #06600F;
+    text-transform: uppercase;
+    color: white;
+    line-height: 30px;
+    height: max-content;
+}
+.navbar_menu_card_lists{
+    display: flex;
+}
+.navbar_menu_card_link{
+    padding: 22px 14px;
+    color: white;
+    font-size: 18px;
+    font-weight: 400;
+    transition: 0.5s;
+}
+.navbar_menu_card_link:hover{
+    background-color: #69CF17BF;
+}
+.header{
+    width: 100%;
+    height: 100%;
+    background-color: #000;
+  
+     
+    display: flex;
+    text-align: center;
+    justify-content: center;
+}
+.container2{
+    background-color: #000;
+
+}
+
+
+
+
+
+
+.header_img{
+    margin-top: 30px;
+    width: 1110px;
+    height: 400px;
+   position: absolute;
+   margin-top: 30px;
+margin-bottom: 30px;
+margin-left: 80px;
+margin-right: 100px;
+
+
+}   
+.header_box_parda{
+position: relative;
+margin-top: 167px;
+margin-bottom: 168px;
+margin-left: 480px;
+margin-right: 413px;
+}
+.header_box_parda_title{
+    width: 283px;
+    height: 65px;
+    font-family: raleway;
+    font-size: 55px;
+    font-weight: 700;
+    color: #69CF17BF;
+}
+.header_box2_text{
+    margin-top: 30px;
+    width: 1110px;
+    height: 403px;
+   font-family: raleway;
+   font-size: 18px;
+   font-weight: 700;
+   line-height: 25px;
+   color: #fff;
+}
+.section_1_box{
+    width: 1600px;
+    height: 80px;
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+.section_1_title{
+    width: 263px;
+    height: 40px;
+    font-family: raleway;
+    font-weight: 700;
+    font-size: 50px;
+    line-height: 40px;
+    color: #69CF17BF;
+}
+.map{
+    width: 100%;
+}
